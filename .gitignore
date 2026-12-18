@@ -1,0 +1,10 @@
+# Assignment reports, evidence, and archives
+docs/
+evidence/
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

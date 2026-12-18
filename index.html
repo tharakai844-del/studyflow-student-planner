@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyFlow | Home Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Study<span>Flow</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        &#9776;
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="tasks.html">My Tasks</a></li>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="study-tips.html">Study Tips</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <h1>Welcome to StudyFlow</h1>
+      <p>Organize your university modules, manage upcoming deadlines, and track your study progress in one simple place.</p>
+      <a href="tasks.html" class="btn btn-primary">+ Add New Task</a>
+    </section>
+
+    <section class="dashboard-section" aria-labelledby="overview-heading">
+      <h2 id="overview-heading">Study Overview</h2>
+      <div class="stats-grid">
+        <article class="card stat-card">
+          <h3>Total Tasks</h3>
+          <p class="stat-number" id="total-tasks">0</p>
+        </article>
+        <article class="card stat-card">
+          <h3>Completed</h3>
+          <p class="stat-number text-success" id="completed-tasks">0</p>
+        </article>
+        <article class="card stat-card">
+          <h3>Pending</h3>
+          <p class="stat-number text-primary" id="pending-tasks">0</p>
+        </article>
+      </div>
+
+      <div class="card progress-card">
+        <div class="progress-header">
+          <h3>Overall Study Progress</h3>
+          <span id="progress-percent">25%</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-fill" id="progress-fill" style="width: 25%;"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="deadlines-section" aria-labelledby="deadlines-heading">
+      <h2 id="deadlines-heading">Upcoming Deadlines</h2>
+      <div class="card">
+        <ul class="deadline-list" id="upcoming-deadlines">
+          <li class="deadline-item">
+            <div>
+              <strong>Complete SE2011 Wireframes</strong>
+              <span class="badge">Web Technologies</span>
+            </div>
+            <span class="due-date">Due: 2026-12-18</span>
+          </li>
+          <li class="deadline-item">
+            <div>
+              <strong>Normalize ER Diagram</strong>
+              <span class="badge">Database Systems</span>
+            </div>
+            <span class="due-date">Due: 2026-12-20</span>
+          </li>
+          <li class="deadline-item">
+            <div>
+              <strong>Binary Search Lab Sheet</strong>
+              <span class="badge">Algorithms</span>
+            </div>
+            <span class="due-date">Due: 2026-12-22</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 StudyFlow &ndash; Student Study Planner | SE2011 Individual Project</p>
+    </div>
+  </footer>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

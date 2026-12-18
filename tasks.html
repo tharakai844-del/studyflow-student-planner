@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyFlow | My Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Study<span>Flow</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        &#9776;
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tasks.html" class="active" aria-current="page">My Tasks</a></li>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="study-tips.html">Study Tips</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>My Study Tasks</h1>
+      <p>Add new study tasks, filter by subject or status, and mark completed work.</p>
+    </section>
+
+    <section class="card" aria-labelledby="add-task-heading">
+      <h2 id="add-task-heading">Add Study Task</h2>
+      <form id="task-form" class="task-form" novalidate>
+        <div class="form-group">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" name="taskTitle" placeholder="e.g., Review HTML5 semantic elements" required>
+          <span class="error-message" id="title-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="task-subject">Subject</label>
+            <select id="task-subject" name="taskSubject" required>
+              <option value="">-- Select a subject --</option>
+              <option value="Web Technologies">Web Technologies</option>
+              <option value="Database Systems">Database Systems</option>
+              <option value="Algorithms">Algorithms</option>
+              <option value="Software Engineering">Software Engineering</option>
+            </select>
+            <span class="error-message" id="subject-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="task-date">Due Date</label>
+            <input type="date" id="task-date" name="taskDate" required>
+            <span class="error-message" id="date-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="task-priority">Priority</label>
+            <select id="task-priority" name="taskPriority">
+              <option value="Low">Low</option>
+              <option value="Medium" selected>Medium</option>
+              <option value="High">High</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Add Task</button>
+          <span class="form-feedback" id="form-feedback" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+
+    <section class="card" aria-labelledby="task-list-heading">
+      <div class="list-header">
+        <h2 id="task-list-heading">Task List</h2>
+        <div class="filter-controls">
+          <div class="form-group">
+            <label for="search-tasks" class="sr-only">Search tasks</label>
+            <input type="search" id="search-tasks" placeholder="Search tasks...">
+          </div>
+          <div class="form-group">
+            <label for="filter-subject" class="sr-only">Filter by subject</label>
+            <select id="filter-subject">
+              <option value="all">All Subjects</option>
+              <option value="Web Technologies">Web Technologies</option>
+              <option value="Database Systems">Database Systems</option>
+              <option value="Algorithms">Algorithms</option>
+              <option value="Software Engineering">Software Engineering</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="filter-status" class="sr-only">Filter by status</label>
+            <select id="filter-status">
+              <option value="all">All Statuses</option>
+              <option value="pending">Pending</option>
+              <option value="completed">Completed</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn-secondary" id="reset-filters-btn">Reset Filters</button>
+        </div>
+      </div>
+
+      <ul class="task-list" id="task-list">
+        <li class="task-item">
+          <div class="task-info">
+            <h3>Complete SE2011 Wireframes</h3>
+            <p class="task-meta">
+              <span class="badge">Web Technologies</span>
+              <span>Due: 2026-12-18</span>
+              <span class="priority priority-high">High</span>
+            </p>
+          </div>
+          <div class="task-actions">
+            <button type="button" class="btn btn-success">Complete</button>
+            <button type="button" class="btn btn-danger">Delete</button>
+          </div>
+        </li>
+
+        <li class="task-item task-completed">
+          <div class="task-info">
+            <h3>Read HTML5 Semantic Guide</h3>
+            <p class="task-meta">
+              <span class="badge">Web Technologies</span>
+              <span>Due: 2026-12-14</span>
+              <span class="priority priority-low">Low</span>
+            </p>
+          </div>
+          <div class="task-actions">
+            <button type="button" class="btn btn-secondary">Undo</button>
+            <button type="button" class="btn btn-danger">Delete</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 StudyFlow &ndash; Student Study Planner | SE2011 Individual Project</p>
+    </div>
+  </footer>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

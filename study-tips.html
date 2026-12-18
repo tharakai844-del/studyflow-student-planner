@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyFlow | Study Tips</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Study<span>Flow</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        &#9776;
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tasks.html">My Tasks</a></li>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="study-tips.html" class="active" aria-current="page">Study Tips</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>Effective Study Techniques</h1>
+      <p>Use these proven methods to stay focused, retain more information, and manage your time.</p>
+    </section>
+
+    <section class="tips-grid" aria-label="Study techniques">
+      <article class="card tip-card">
+        <img src="images/pomodoro.svg" alt="Diagram showing 25 minutes of focus followed by a 5-minute break" class="tip-image">
+        <h2>Pomodoro Technique</h2>
+        <p>Work in focused 25-minute intervals followed by a 5-minute break to prevent burnout.</p>
+        <div class="tip-details">
+          <p><strong>How to apply:</strong> Pick one task from My Tasks, set a 25-minute timer, and avoid distractions until the timer rings.</p>
+        </div>
+        <button type="button" class="btn btn-secondary toggle-tip-btn">Show Details</button>
+      </article>
+
+      <article class="card tip-card">
+        <img src="images/active-recall.svg" alt="Diagram showing testing yourself with questions to strengthen memory" class="tip-image">
+        <h2>Active Recall</h2>
+        <p>Test yourself on key concepts instead of passively re-reading lecture slides.</p>
+        <div class="tip-details">
+          <p><strong>How to apply:</strong> Close your notes after reading a topic and write down everything you remember, then check for gaps.</p>
+        </div>
+        <button type="button" class="btn btn-secondary toggle-tip-btn">Show Details</button>
+      </article>
+
+      <article class="card tip-card">
+        <img src="images/spaced-repetition.svg" alt="Bar chart illustrating reviewing material on Day 1, Day 3, Day 7, and Day 14" class="tip-image">
+        <h2>Spaced Repetition</h2>
+        <p>Review material at increasing intervals over several days to build long-term memory.</p>
+        <div class="tip-details">
+          <p><strong>How to apply:</strong> Schedule short review tasks in StudyFlow for Day 1, Day 3, Day 7, and Day 14 after a lecture.</p>
+        </div>
+        <button type="button" class="btn btn-secondary toggle-tip-btn">Show Details</button>
+      </article>
+
+      <article class="card tip-card">
+        <img src="images/time-blocking.svg" alt="Schedule diagram showing dedicated time blocks for Web Technologies and Database Systems" class="tip-image">
+        <h2>Time Blocking</h2>
+        <p>Assign specific blocks of your day to individual subjects so priorities stay clear.</p>
+        <div class="tip-details">
+          <p><strong>How to apply:</strong> Group similar tasks by subject and dedicate 60&ndash;90 minute blocks to each module.</p>
+        </div>
+        <button type="button" class="btn btn-secondary toggle-tip-btn">Show Details</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 StudyFlow &ndash; Student Study Planner | SE2011 Individual Project</p>
+    </div>
+  </footer>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

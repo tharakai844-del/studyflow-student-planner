@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyFlow | Subjects</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Study<span>Flow</span></a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+        &#9776;
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tasks.html">My Tasks</a></li>
+          <li><a href="subjects.html" class="active" aria-current="page">Subjects</a></li>
+          <li><a href="study-tips.html">Study Tips</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-intro">
+      <h1>My Subjects</h1>
+      <p>Select a subject card below to view and filter its study tasks.</p>
+    </section>
+
+    <section class="subjects-grid" aria-label="Subject cards">
+      <article class="card subject-card" data-subject="Web Technologies">
+        <h2>Web Technologies</h2>
+        <p class="subject-count">2 Tasks &bull; 1 Completed</p>
+        <button type="button" class="btn btn-secondary">View Tasks</button>
+      </article>
+
+      <article class="card subject-card" data-subject="Database Systems">
+        <h2>Database Systems</h2>
+        <p class="subject-count">1 Task &bull; 0 Completed</p>
+        <button type="button" class="btn btn-secondary">View Tasks</button>
+      </article>
+
+      <article class="card subject-card" data-subject="Algorithms">
+        <h2>Algorithms</h2>
+        <p class="subject-count">1 Task &bull; 0 Completed</p>
+        <button type="button" class="btn btn-secondary">View Tasks</button>
+      </article>
+
+      <article class="card subject-card" data-subject="Software Engineering">
+        <h2>Software Engineering</h2>
+        <p class="subject-count">0 Tasks &bull; 0 Completed</p>
+        <button type="button" class="btn btn-secondary">View Tasks</button>
+      </article>
+    </section>
+
+    <section class="card" aria-labelledby="filtered-heading">
+      <div class="list-header">
+        <h2 id="filtered-heading">Filtered Tasks</h2>
+        <button type="button" class="btn btn-secondary" id="show-all-subjects">Show All</button>
+      </div>
+      <ul class="task-list" id="subject-task-list">
+        <li class="task-item">
+          <div class="task-info">
+            <h3>Complete SE2011 Wireframes</h3>
+            <p class="task-meta">
+              <span class="badge">Web Technologies</span>
+              <span>Due: 2026-12-18</span>
+            </p>
+          </div>
+          <span class="status-pill">Pending</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 StudyFlow &ndash; Student Study Planner | SE2011 Individual Project</p>
+    </div>
+  </footer>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
